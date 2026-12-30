@@ -2,10 +2,10 @@
 
 Manufacturer of custom **3.7V Lithium Polymer (LiPo) pouch batteries**, **18650/21700 battery packs**, and **certified power solutions** for IoT, wearables, medical sensors, and industrial hardware.
 
-- **Website:** [ydlbattery.com](https://ydlbattery.com/)
-- **3D STEP Battery Generator:** [3d.ydlbattery.com](https://3d.ydlbattery.com/)
-- **Custom LiPo Configurator & RFQ:** [Custom 3.7V LiPo Battery](https://ydlbattery.com/pages/custom-3-7v-lipo-battery)
-- **Technical Guides:** [Engineering Guides](https://ydlbattery.com/pages/technical-guides)
+- **Website:** [ydlbattery.com](https://ydlbattery.com/?utm_source=github&utm_medium=profile&utm_campaign=ydlbattery)
+- **3D STEP Battery Generator:** [3d.ydlbattery.com](https://3d.ydlbattery.com/?utm_source=github&utm_medium=profile&utm_campaign=ydlbattery)
+- **Custom LiPo Configurator & RFQ:** [Custom 3.7V LiPo Battery](https://ydlbattery.com/pages/custom-3-7v-lipo-battery?utm_source=github&utm_medium=profile&utm_campaign=ydlbattery)
+- **Technical Guides:** [Engineering Guides](https://ydlbattery.com/pages/technical-guides?utm_source=github&utm_medium=profile&utm_campaign=ydlbattery)
 
 ---
 
